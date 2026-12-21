@@ -150,4 +150,4 @@ unimate/
 ---
 
 ## Author
-**Kritika Singh **
+Kritika Singh 
