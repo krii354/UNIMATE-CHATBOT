@@ -149,5 +149,5 @@ unimate/
 
 ---
 
-## Author
+ Author
 Kritika Singh 
