@@ -146,3 +146,8 @@ unimate/
 - 🎯 Better conversational UI
 - 📊 Analytics dashboard
 - 📱 Mobile optimization
+
+---
+
+## Author
+**Kritika Singh **
