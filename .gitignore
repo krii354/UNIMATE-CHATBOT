@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+
+# Environment variables
+.env
+
+# Playwright
+playwright-report/
+test-results/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Node (just in case)
+node_modules/
+.next/
+
+# Database (if any local)
+*.sqlite3
+# Private student data
+student_detail.csv
+
+# Exclude file containing database credentials
+insert_faculty.py
+
+# Private session data
+app/session/
